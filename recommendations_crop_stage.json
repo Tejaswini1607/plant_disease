@@ -1,0 +1,814 @@
+{
+    "Apple": {
+        "healthy": {
+            "note": "Apple plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Blueberry": {
+        "healthy": {
+            "note": "Blueberry plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Cherry": {
+        "healthy": {
+            "note": "Cherry plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Corn": {
+        "healthy": {
+            "note": "Corn plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Grape": {
+        "healthy": {
+            "note": "Grape plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Orange": {
+        "healthy": {
+            "note": "Orange plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Peach": {
+        "healthy": {
+            "note": "Peach plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Pepper bell": {
+        "healthy": {
+            "note": "Pepper bell plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Potato": {
+        "healthy": {
+            "note": "Potato plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Raspberry": {
+        "healthy": {
+            "note": "Raspberry plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Soybean": {
+        "healthy": {
+            "note": "Soybean plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Squash": {
+        "healthy": {
+            "note": "Squash plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Strawberry": {
+        "healthy": {
+            "note": "Strawberry plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    },
+    "Tomato": {
+        "healthy": {
+            "note": "Tomato plant is healthy. Keep up the good care!",
+            "home_remedy": [
+                "Use compost regularly",
+                "Ensure proper watering and sunlight"
+            ],
+            "pesticide": [
+                "No pesticide needed at this stage"
+            ],
+            "agronomy": [
+                "Monitor leaves weekly",
+                "Practice crop rotation"
+            ]
+        },
+        "disease_easy": {
+            "home_remedy": [
+                "Neem oil spray once a week",
+                "Garlic-chili water spray"
+            ],
+            "pesticide": [
+                "Use mild organic pesticide (e.g., neem-based)",
+                "Copper-based fungicide (low dose)"
+            ],
+            "agronomy": [
+                "Remove visibly infected leaves",
+                "Avoid overwatering and ensure ventilation"
+            ]
+        },
+        "disease_moderate": {
+            "home_remedy": [
+                "Baking soda + soap solution spray",
+                "Apply turmeric paste on infected areas"
+            ],
+            "pesticide": [
+                "Copper oxychloride spray",
+                "Use fungicides like Mancozeb"
+            ],
+            "agronomy": [
+                "Improve soil drainage",
+                "Avoid touching wet foliage"
+            ]
+        },
+        "disease_severe": {
+            "home_remedy": [
+                "Remove and burn heavily infected parts",
+                "Spray turmeric + aloe vera solution"
+            ],
+            "pesticide": [
+                "Use systemic fungicide (e.g., Carbendazim)",
+                "Apply bio-fungicide with Trichoderma"
+            ],
+            "agronomy": [
+                "Isolate infected plants",
+                "Replant with resistant variety if needed"
+            ]
+        }
+    }
+}
